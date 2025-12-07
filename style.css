@@ -1,0 +1,49 @@
+.hero{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    height: 100vh;
+    background: url(assets/img1.jpeg);
+    background-repeat:no-repeat;
+    background-size:cover;
+    text-align:center;
+
+}
+
+
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+
+}
+    
+
+    .A-propos{
+        display: flex;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+
+
+    }
+
+    .liste1{
+        display: flex;
+        
+        justify-content: space-around;
+
+    }
+
+
+    img{
+        height: 300px;
+        width: 100%;
+    }
+
+.test{
+    width: 100%;
+    
+}
